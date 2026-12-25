@@ -1,0 +1,12 @@
+[
+{"type":"header","version":"5.2.1","comment":"Export to JSON plugin for PHPMyAdmin"},
+{"type":"database","name":"miora_ecommerce"},
+{"type":"table","name":"user","database":"miora_ecommerce","data":
+[
+{"id":"1c4125cb-164e-4024-a7d9-e06c1ca93e35","first_name":null,"last_name":null,"phone_number":"09343929968","phone_verified":"1","email":"erfan-3@gmail.com","email_verified":"0","password":"$2b$10$WQk5COVsATM3yhrSWuUlK.h\/APKizwugfTBr9W\/FmaC3FdLeA0JVm","birth_date":null,"gender":null,"bank_account_number":null,"sheba_number":null,"is_verified":"0","newsletter_subscribed":"0","role":"CUSTOMER","wallet_balance":"0","created_at":"2025-11-29 16:36:15.968","updated_at":"2025-11-29 16:36:15.968","deleted_at":null},
+{"id":"2ef6e3b1-1cd8-4fbf-a7fc-c20745a59395","first_name":null,"last_name":null,"phone_number":"09131570963","phone_verified":"1","email":"erfan@gmail.com","email_verified":"0","password":"$2b$10$QFlf4.JfQjJntSrUYwpgRufkQd2MC2YkEgl9CQDzBlE1eEhva3b3K","birth_date":null,"gender":null,"bank_account_number":null,"sheba_number":null,"is_verified":"0","newsletter_subscribed":"0","role":"CUSTOMER","wallet_balance":"0","created_at":"2025-11-30 08:30:31.338","updated_at":"2025-11-30 08:30:31.338","deleted_at":null},
+{"id":"7ed038b9-23d0-4048-8eea-bb1af9a290c2","first_name":null,"last_name":null,"phone_number":"09393929968","phone_verified":"0","email":"erfan-2@gmail.com","email_verified":"0","password":"$2b$10$e93NI60uaR4DZ\/Fp4TDjRuVivUlaFmghiTn9Y.swiE.3sO3NZYxsK","birth_date":null,"gender":null,"bank_account_number":null,"sheba_number":null,"is_verified":"0","newsletter_subscribed":"0","role":"CUSTOMER","wallet_balance":"0","created_at":"2025-11-22 09:29:07.342","updated_at":"2025-11-22 09:29:07.342","deleted_at":null},
+{"id":"f629f77e-59df-4c77-8761-abcc2a3b5f8f","first_name":null,"last_name":null,"phone_number":"09393929965","phone_verified":"1","email":"214234234@gmail.com","email_verified":"0","password":"$2b$10$hJc63ktXubwpd.qoEIelZ.iTiA71khNB6CLNFpB42d7mSfQ7qIqIi","birth_date":null,"gender":null,"bank_account_number":null,"sheba_number":null,"is_verified":"0","newsletter_subscribed":"0","role":"CUSTOMER","wallet_balance":"0","created_at":"2025-12-02 05:30:31.528","updated_at":"2025-12-02 05:30:31.528","deleted_at":null}
+]
+}
+]

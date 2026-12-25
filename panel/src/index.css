@@ -1,0 +1,481 @@
+@import "tailwindcss";
+
+@layer components {
+
+  /* WebKit Browsers (Chrome, Safari, Edge) */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #c8900d;
+    border-radius: 4px;
+  }
+
+  .rmdp-container {
+    @apply w-full
+  }
+  .message-status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.checkmark {
+  width: 14px;
+  height: 2px;
+  border-radius: 2px;
+  background: #888;
+  transform: rotate(-45deg);
+}
+
+.checkmark.read {
+  background: #33aaff;
+}
+
+
+  .loader {
+    width: 60px;
+    aspect-ratio: 4;
+    --_g: no-repeat radial-gradient(circle closest-side, #8b8b8b 90%, #2b2b2b00);
+    background:
+      var(--_g) 0% 50%,
+      var(--_g) 50% 50%,
+      var(--_g) 100% 50%;
+    background-size: calc(100%/3) 100%;
+    animation: l7 1s infinite linear;
+  }
+  
+  @keyframes l7 {
+    33% {
+      background-size: calc(100%/3) 0%, calc(100%/3) 100%, calc(100%/3) 100%
+    }
+  
+    50% {
+      background-size: calc(100%/3) 100%, calc(100%/3) 0%, calc(100%/3) 100%
+    }
+  
+    66% {
+      background-size: calc(100%/3) 100%, calc(100%/3) 100%, calc(100%/3) 0%
+    }
+  }
+  
+  @keyframes loading {
+    0% {
+      opacity: 0;
+    }
+  
+    100% {
+      opacity: 1;
+    }
+  }
+}
+
+@layer base {
+  .Toastify__toast {
+    @apply max-md:text-xs
+  }
+  .recharts-layer {
+    @apply *:!w-12
+  }
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 100;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Thin.woff2") format("woff2"),
+}
+
+@font-face {
+  font-family: parastoo;
+  src: url("./assets/fonts/Parastoo.woff");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 200;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-UltraLight.woff2") format("woff2"),
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 300;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Light.woff2") format("woff2"),
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 500;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Medium.woff2") format("woff2"),
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 600;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Medium.woff2") format("woff2"),
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 800;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-DemiBold.woff2") format("woff2"),
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 900;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Black.woff2") format("woff2"),
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 950;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-ExtraBlack.woff2") format("woff2"),
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 1000;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Heavy.woff2") format("woff2"),
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: bold;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Bold.woff2") format("woff2"),
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: normal;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Regular.woff2") format("woff2"),
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.mini-scrollbar::-webkit-scrollbar {
+  scrollbar-width: 7px;
+}
+
+.mini-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.mini-scrollbar::-webkit-scrollbar-track-piece {
+  background: #eee;
+}
+
+.mini-scrollbar::-webkit-scrollbar-thumb {
+  background: #888;
+}
+
+.datePickerStyle {
+  width: 100%;
+  background-color: black;
+}
+
+button,
+button:focus,
+textarea {
+  outline: none;
+}
+
+table thead th {
+  white-space: nowrap;
+}
+
+.table-th-style th {
+  color: rgb(60, 62, 66);
+  font-size: 12px;
+  text-align: center;
+}
+
+input:focus,
+button:focus,
+select:focus {
+  outline: none;
+}
+
+input,
+textarea {
+  font-size: 0.875rem;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+* {
+  font-family: IRANYekanXFaNum !important;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+button:hover {
+  opacity: 0.75;
+}
+
+body {
+  margin: 0;
+  font-family: IRANYekanXFaNum -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
+    "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  direction: rtl;
+  background-color: #f8f7fa;
+  font-family: IRANSansXV, sans-serif;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+.dir-ltr {
+  direction: ltr;
+}
+
+.dir-rtl {
+  direction: rtl;
+}
+
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("/images/chevron-down.svg");
+  background-size: 15px;
+  background-repeat: no-repeat;
+  background-position-x: 10px;
+  background-position-y: 13px;
+}
+
+@page {
+  size: A5;
+  margin: 0;
+}
+
+
+.a5-print-container {
+  width: calc(100vw - 10mm);
+  min-height: calc(100vh - 10mm);
+  margin: 5mm;
+  padding: 5mm;
+  box-sizing: border-box;
+  background: white;
+  box-shadow: none;
+}
+
+@media print {
+  .a5-print-container {
+    width: calc(100vw - 10mm) !important;
+    min-height: unset !important;
+    margin: 5mm !important;
+    padding: 5mm !important;
+    box-shadow: none !important;
+    background: white !important;
+  }
+
+  body,
+  html {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100vw !important;
+  }
+  .print-hidden {
+    display: none;
+  }
+
+  table,
+  pre,
+  blockquote {
+    page-break-inside: avoid;
+  }
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 770px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1020px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1080px;
+  }
+}
+
+@media (min-width: 1500px) {
+  .container {
+    max-width: unset;
+  }
+}
+
+.bg-sell-buy {
+  background: url("/images/store-2.jpg") no-repeat;
+  background-size: cover;
+}
+
+.gold-btn {
+  background-color: #a27a25 !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  text-align: center !important;
+  padding: 8px !important;
+  box-shadow: 1px 1px 1px #dddcdc !important;
+  border-radius: 5px !important;
+}
+
+.gold-btn-2 {
+  background-color: #c8900d !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  text-align: center !important;
+  padding: 8px !important;
+  box-shadow: 1px 1px 1px #dddcdc !important;
+  border-radius: 5px !important;
+}
+
+.green-btn {
+  background-color: #098c3d !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  text-align: center !important;
+  padding: 8px !important;
+  box-shadow: 1px 1px 1px #dddcdc !important;
+  border-radius: 5px !important;
+}
+
+.green-btn-2 {
+  background-color: #08be91 !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  text-align: center !important;
+  padding: 8px !important;
+  box-shadow: 1px 1px 1px #dddcdc !important;
+  border-radius: 5px !important;
+}
+
+@media print {
+  .print-hidden {
+    display: none;
+  }
+}
+
+.dashboard-h2-head {
+  background-color: #001862;
+  border-bottom: solid 2px #c1a46f;
+  background-color: #f0f0f0 !important;
+  border-radius: 0px !important;
+}
+
+.dashboard-h6-head {
+  background-color: #f2f2f2;
+  box-shadow: 1px 2px 3px #d7d7d782 !important;
+  border-bottom: solid 2px #1a95d0;
+}
+
+.dashboard-head {
+  border-bottom: solid 1px #a27a25 !important;
+  padding-bottom: 13px;
+  font-size: 13px;
+  font-weight: 600;
+  background-color: #f4f4f4c9;
+  padding: 15px;
+  box-shadow: 4px 4px 7px #dfdddd !important;
+  color: #1c1c1c !important;
+}
+
+.order-head {
+  background-color: #f0f0f0 !important;
+  padding: 7px;
+  border-radius: 2px;
+  border-bottom: solid 2px #dbbd86 !important;
+}
+
+.calculate-price-div {
+  background-color: #174184 !important;
+  color: #e8e8e8 !important;
+  text-align: center;
+  padding: 11px;
+  font-size: 20px !important;
+  border-radius: 7px;
+}
+
+.category-card-head {
+  background-color: #dbbd86 !important;
+  color: #fff;
+  height: 60px;
+}
+
+.category-card-contebt {
+  background-color: #eee !important;
+  margin-top: 1px;
+  height: 36px;
+  padding-top: 9px;
+}
+
+@theme {
+  --font-parastoo: "parastoo"
+}

@@ -1,0 +1,410 @@
+@import "tailwindcss";
+
+/* new tailwindcss config */
+@layer base {
+  *[disabled] {
+    @apply opacity-50 cursor-not-allowed;
+  }
+}
+
+@layer components {
+  /* WebKit Browsers (Chrome, Safari, Edge) */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #c8900d;
+    border-radius: 4px;
+  }
+  .loader {
+    width: 60px;
+    aspect-ratio: 4;
+    --_g: no-repeat radial-gradient(circle closest-side, #8b8b8b 90%, #2b2b2b00);
+    background: var(--_g) 0% 50%, var(--_g) 50% 50%, var(--_g) 100% 50%;
+    background-size: calc(100% / 3) 100%;
+    animation: l7 1s infinite linear;
+  }
+
+  .Toastify__toast {
+    @apply max-md:!text-xs;
+  }
+  @keyframes l7 {
+    33% {
+      background-size: calc(100% / 3) 0%, calc(100% / 3) 100%,
+        calc(100% / 3) 100%;
+    }
+
+    50% {
+      background-size: calc(100% / 3) 100%, calc(100% / 3) 0%,
+        calc(100% / 3) 100%;
+    }
+
+    66% {
+      background-size: calc(100% / 3) 100%, calc(100% / 3) 100%,
+        calc(100% / 3) 0%;
+    }
+  }
+
+  @keyframes loading {
+    0% {
+      opacity: 0;
+    }
+
+    100% {
+      opacity: 1;
+    }
+  }
+}
+
+/* old ( trash ) tailwidncss config */
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 100;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Thin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 200;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-UltraLight.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 300;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Light.woff2") format("woff");
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 500;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Medium.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 600;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-DemiBold.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 800;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-ExtraBold.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 900;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-ExtraBlack.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 950;
+  src: url("assets/fonts/woff/IRANYekanXFaNum-ExtraBlack.woff") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: 1000;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Heavy.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: bold;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanXFaNum;
+  font-style: normal;
+  font-weight: normal;
+  src: url("/src/assets/fonts/Woff2/IRANYekanXFaNum-Regular.woff2")
+    format("woff2");
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.auth-page__background {
+  background: url(/images/auth_page_background.png), linear-gradient(
+    43deg,
+    rgb(217, 177, 103) 35%,
+    rgba(212, 143, 17, 0.64) 100%
+  ) !important;
+  background-repeat: no-repeat !important;
+  background-size: contain !important;
+  background-position: center !important;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.datePickerStyle {
+  width: 100%;
+  background-color: black;
+}
+
+button,
+button:focus,
+textarea {
+  outline: none;
+}
+
+input:focus,
+button:focus,
+select:focus {
+  outline: none;
+}
+
+input,
+textarea {
+  font-size: 0.875rem;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+* {
+  font-family: IRANYekanXFaNum !important;
+  font-variant-numeric: Persian;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+button:hover {
+  opacity: 0.75;
+}
+
+body {
+  margin: 0;
+  font-family: IRANYekanXFaNum -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
+    "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  direction: rtl;
+  background-color: #fdfdfd;
+  font-family: IRANSansXV, sans-serif;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+.dir-ltr {
+  direction: ltr;
+}
+
+.dir-rtl {
+  direction: rtl;
+}
+
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("/images/chevron-down.svg");
+  background-size: 15px;
+  background-repeat: no-repeat;
+  background-position-x: 10px;
+  background-position-y: 13px;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .print-container,
+  .print-container * {
+    visibility: visible;
+  }
+
+  .print-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 830px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1020px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1080px;
+  }
+}
+
+.bg-store-img {
+  background: url("/images/store-bg.jpg") no-repeat fixed;
+  background-size: cover;
+}
+
+.gold-btn {
+  background-color: #a27a25 !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  text-align: center !important;
+  padding: 8px !important;
+  box-shadow: 1px 1px 1px #dddcdc !important;
+  border-radius: 5px !important;
+}
+
+@supports (-webkit-touch-callout: none) {
+  input,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+.bg-grad-yellow {
+  background: linear-gradient(
+    120.58deg,
+    #fff4b2 7.01%,
+    #ffd700 50%,
+    #f5a623 92.99%
+  );
+}
+
+.bg-buy-btn {
+  background: linear-gradient(91.24deg, #00a69f 0.17%, #00a69f 99.83%);
+}
+
+.bg-invest-yellow {
+  background: linear-gradient(
+    98.65deg,
+    #fffefb -86.77%,
+    #fdc333 38.9%,
+    #daa31a 133.15%
+  );
+}
+
+.bg-invest-green {
+  background: linear-gradient(
+    98.65deg,
+    #fffefb -86.77%,
+    #0aa7af 38.9%,
+    #04b6bf 133.15%
+  );
+}
+
+.receipt-print-container table {
+  width: 100%;
+}
+
+.receipt-print-container th,
+.receipt-print-container td {
+  padding: 4px 6px;
+}
+
+.category-card-head {
+  background-color: #dbbd86 !important;
+  color: #fff;
+  height: 60px;
+}
+
+.product-card {
+  box-shadow: 0px 1px 7px #bfbfbf9e !important;
+  background-color: #fff !important;
+  border-radius: 5px;
+}
+
+.react-code-input input {
+  width: 44px !important;
+  height: 48px !important;
+  text-align: center !important;
+  padding: 0 !important;
+  font-size: 20px !important;
+}
+
+.bg-grad-gold {
+  background: linear-gradient(
+    43deg,
+    rgb(217, 177, 103) 35%,
+    rgba(212, 143, 17, 0.64) 100%
+  );
+}
