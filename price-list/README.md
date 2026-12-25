@@ -1,3 +1,5 @@
-<div align="center">
-  <img src="https://kashkolgold.com/images/logo2.png" width="300" height="300" />
-</div>
+# Kashkool Gold Price List
+
+Price-list display for Kashkool Gold products.
+
+Setup notes are in the repository root `README.md`.

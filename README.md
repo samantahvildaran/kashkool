@@ -1,53 +1,53 @@
-# کشکول گلد
+# Kashkool Gold
 
-سامانه فروش و مدیریت طلای کشکول. این مخزن سه فرانت جدا دارد و به API مشترک `https://api.kashkolgold.com/api` وصل می‌شود.
+Kashkool Gold is a gold sales and management system. This repository contains three frontends that share the API at `https://api.kashkolgold.com/api`.
 
-## اجزا
+## Parts
 
-| پوشه | نقش |
+| Folder | Role |
 | --- | --- |
-| `user-app` | اپ مشتری برای خرید، فروش، سبد، سفارش و پروفایل |
-| `panel` | پنل مدیریت فروشگاه، انبار، قیمت، مشتری و سفارش |
-| `price-list` | نمایش فهرست قیمت محصولات |
+| `user-app` | Customer app for buying, selling, cart, orders, and profile |
+| `panel` | Admin panel for store, warehouse, prices, customers, and orders |
+| `price-list` | Product price list display |
 
-کپی‌های داخل `Zagros_Rayan` و `Zagros Projects` در این مخزن نیستند.
+Copies under `Zagros_Rayan` and `Zagros Projects` are not included.
 
-## امکانات اپ مشتری
+## Customer app features
 
-- ورود و ثبت‌نام با کد یکبارمصرف
-- مشاهده قیمت لحظه‌ای و محصولات
-- خرید و فروش، سبد و انتخاب روش تحویل
-- سفارش‌ها، پروفایل، موجودی و پشتیبانی
-- نسخه قابل نصب با Capacitor و PWA
+- Sign-in and registration with a one-time code
+- Live prices and product browsing
+- Buying and selling, cart, and delivery method
+- Orders, profile, inventory, and support
+- Installable Android build with Capacitor and PWA
 
-## امکانات پنل
+## Panel features
 
-- ورود مدیر
-- داشبورد و قیمت روز
-- محصول، دسته‌بندی، تخفیف و اسلایدر
-- مشتری، فروشنده، نماینده، نقش و کاربر
-- سفارش خرید و فروش، پیش‌فاکتور و گزارش
-- انبار، موجودی، انتقال طلا و اجرت
-- باشگاه مشتریان و تنظیمات عمومی
+- Admin sign-in
+- Dashboard and daily prices
+- Products, categories, discounts, and sliders
+- Customers, sellers, representatives, roles, and users
+- Buy and sell orders, pre-invoices, and reports
+- Warehouse, stock, gold transfer, and wages
+- Customer club and general settings
 
-## پشته فناوری
+## Tech stack
 
-| بخش | فناوری |
+| Layer | Technology |
 | --- | --- |
-| هر سه فرانت | React 19، TypeScript، Vite، Tailwind CSS 4 |
-| ارتباط با سرور | Axios و TanStack Query |
-| اپ مشتری | Capacitor برای اندروید |
+| All three frontends | React 19, TypeScript, Vite, Tailwind CSS 4 |
+| API client | Axios and TanStack Query |
+| Customer app | Capacitor for Android |
 
-## پیش‌نیازها
+## Requirements
 
-- Node.js 20 یا جدیدتر
-- دسترسی به API کشکول
+- Node.js 20 or newer
+- Access to the Kashkool API
 
-بک‌اند در این مخزن نیست. آدرس API داخل `src/utils/constants.ts` هر پروژه تنظیم شده است.
+The backend is not in this repository. The API URL is set in `src/utils/constants.ts` in each project.
 
-## راه‌اندازی
+## Setup
 
-برای هر پوشه:
+For each folder:
 
 ```bash
 cd user-app
@@ -55,7 +55,7 @@ npm install
 npm run dev
 ```
 
-همین کار را برای `panel` و `price-list` تکرار کنید. اگر هم‌زمان اجرا می‌کنید، پورت جدا بدهید:
+Repeat this for `panel` and `price-list`. If they run at the same time, use separate ports:
 
 ```bash
 npm run dev -- --port 5173
@@ -63,15 +63,15 @@ npm run dev -- --port 5174
 npm run dev -- --port 5175
 ```
 
-## ساخت نسخه Production
+## Production build
 
 ```bash
 npm run build
 ```
 
-خروجی در پوشه `dist` همان پروژه ساخته می‌شود.
+The build output is written to that project's `dist` folder.
 
-برای اپ اندروید مشتری:
+For the customer Android app:
 
 ```bash
 cd user-app
@@ -79,25 +79,25 @@ npm run build
 npx cap sync android
 ```
 
-## مسیرهای اصلی
+## Main routes
 
-### اپ مشتری
+### Customer app
 
-| مسیر | صفحه |
+| Route | Page |
 | --- | --- |
-| `/` | خانه |
-| `/products` | محصولات |
-| `/cart` | سبد خرید |
-| `/orders` | سفارش‌ها |
-| `/profile` | پروفایل |
-| `/login` | ورود |
+| `/` | Home |
+| `/products` | Products |
+| `/cart` | Cart |
+| `/orders` | Orders |
+| `/profile` | Profile |
+| `/login` | Sign in |
 
-### پنل
+### Panel
 
-پنل شامل داشبورد، محصولات، سفارش‌ها، مشتریان، انبار، قیمت روز و تنظیمات است. مسیرها در `panel/src/routes/AppRoutes.tsx` تعریف شده‌اند.
+The panel includes the dashboard, products, orders, customers, warehouse, daily prices, and settings. Routes are defined in `panel/src/routes/AppRoutes.tsx`.
 
-## امنیت
+## Security
 
-- فایل اطلاعات هاست و رمزها را داخل مخزن نگذارید.
-- آدرس API را قبل از انتشار با محیط واقعی هماهنگ کنید.
-- کلید کپچا و توکن‌ها را فقط در محیط اجرا نگه دارید.
+- Do not commit host credentials or passwords.
+- Confirm the API URL matches the live environment before release.
+- Keep captcha keys and tokens in the runtime environment only.
